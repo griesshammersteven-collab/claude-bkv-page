@@ -17,6 +17,7 @@ Statische Sales-Landing-Page für Stevens bKV-Angebot (betriebliche Krankenversi
 - `styles.css` — Design-Tokens (Farben/Radius) als CSS-Variablen in `:root`, mobile-first Media-Queries ab 640px/1024px
 - `script.js` — FAQ-Accordion (einziges JS-Feature)
 - `impressum.html`, `datenschutz.html` — rechtliche Pflichtseiten, im Footer von `index.html` verlinkt
+- `crm/` — Datenbank-Kern für das Vermögensberater-CRM (Supabase-Migration, Demo-Seed, Tests), siehe `crm/README.md`. Gehört fachlich nicht zur Landing Page; vor dem Merge nach `main` in ein eigenes Repo umziehen, sonst wird der Ordner von Netlify mit ausgeliefert.
 
 Kein Build-Tooling, keine Dependencies — einfach `index.html` öffnen oder per beliebigem Static-Host (Netlify, Vercel, GitHub Pages) deployen.
 
